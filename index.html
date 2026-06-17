@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bhakti Agarwal — Content Writer & AI Strategist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --burg: #6B1A2A;
+    --burg-light: #8B2A3E;
+    --burg-pale: #F5EAEC;
+    --cream: #F7F3EE;
+    --cream-dark: #EDE5D8;
+    --cream-mid: #E8DDD0;
+    --ink: #1C0A10;
+    --muted: #7A5A62;
+    --border-burg: rgba(107,26,42,0.18);
+    --border-cream: rgba(107,26,42,0.1);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Outfit', sans-serif;
+    background: var(--cream);
+    color: var(--ink);
+    min-height: 100vh;
+  }
+
+  .pf {
+    max-width: 740px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 4rem;
+  }
+
+  /* NAV */
+  .nav-bar {
+    background: var(--burg);
+    padding: 13px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 14px;
+    margin-bottom: 20px;
+  }
+  .nav-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff;
+    letter-spacing: .03em;
+  }
+  .nav-links { display: flex; gap: 20px; }
+  .nav-link {
+    font-size: 11px;
+    color: rgba(255,255,255,.72);
+    font-weight: 400;
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    cursor: pointer;
+    text-decoration: none;
+    transition: color .15s;
+  }
+  .nav-link:hover { color: #fff; }
+
+  /* HERO */
+  .hero-block {
+    background: var(--burg-pale);
+    border-radius: 18px;
+    padding: 2.2rem 2.2rem 2rem;
+    margin-bottom: 16px;
+    border: 1px solid var(--border-burg);
+  }
+  .hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: var(--burg);
+    color: rgba(255,255,255,.9);
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: .15em;
+    text-transform: uppercase;
+    padding: 5px 13px;
+    border-radius: 100px;
+    margin-bottom: 1.2rem;
+  }
+  .avail-dot {
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: #b8f0c8;
+    animation: pulse 2s infinite;
+    flex-shrink: 0;
+  }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.3} }
+
+  .hero-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.6rem, 7vw, 4rem);
+    font-weight: 700;
+    line-height: 1.05;
+    color: var(--burg);
+    letter-spacing: -.01em;
+    margin-bottom: .35rem;
+  }
+  .hero-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem;
+    font-weight: 400;
+    font-style: italic;
+    color: var(--muted);
+    margin-bottom: 1rem;
+    letter-spacing: .01em;
+  }
+  .hero-desc {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.72;
+    max-width: 500px;
+    font-weight: 300;
+  }
+  .hero-cta {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 1.5rem;
+  }
+
+  /* BUTTONS */
+  .btn-burg {
+    background: var(--burg);
+    color: #fff;
+    border: none;
+    font-family: 'Outfit', sans-serif;
+    font-weight: 500;
+    font-size: 13px;
+    letter-spacing: .04em;
+    padding: 11px 24px;
+    border-radius: 100px;
+    cursor: pointer;
+    transition: background .15s;
+    text-decoration: none;
+    display: inline-block;
+  }
+  .btn-burg:hover { background: var(--burg-light); }
+  .btn-outline {
+    background: transparent;
+    color: var(--burg);
+    border: 1.5px solid var(--burg);
+    font-family: 'Outfit', sans-serif;
+    font-weight: 500;
+    font-size: 13px;
+    letter-spacing: .04em;
+    padding: 10px 24px;
+    border-radius: 100px;
+    cursor: pointer;
+    transition: background .15s, color .15s;
+    text-decoration: none;
+    display: inline-block;
+  }
+  .btn-outline:hover { background: var(--burg); color: #fff; }
+  .btn-cream {
+    background: var(--cream);
+    color: var(--burg);
+    border: none;
+    font-family: 'Outfit', sans-serif;
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: .04em;
+    padding: 12px 28px;
+    border-radius: 100px;
+    cursor: pointer;
+    transition: background .15s;
+    text-decoration: none;
+    display: inline-block;
+  }
+  .btn-cream:hover { background: var(--cream-dark); }
+
+  /* MARQUEE */
+  .marquee-wrap {
+    background: var(--burg);
+    border-radius: 12px;
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 10px 0;
+    margin-bottom: 16px;
+  }
+  .marquee-inner { display: inline-block; animation: marquee 22s linear infinite; }
+  .marquee-item {
+    display: inline-block;
+    font-size: 10.5px;
+    font-weight: 500;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,.75);
+    padding: 0 1.3rem;
+    font-family: 'Outfit', sans-serif;
+  }
+  .mdot {
+    display: inline-block;
+    width: 3px; height: 3px;
+    border-radius: 50%;
+    background: rgba(255,255,255,.35);
+    vertical-align: middle;
+  }
+  @keyframes marquee { from{transform:translateX(0)} to{transform:translateX(-50%)} }
+
+  /* SERVICES */
+  .services-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .svc {
+    background: var(--cream-dark);
+    border: 1px solid var(--border-cream);
+    border-radius: 16px;
+    padding: 1.3rem 1.4rem;
+    transition: transform .15s;
+  }
+  .svc:hover { transform: translateY(-2px); }
+  .svc.dark { background: var(--burg); border-color: transparent; }
+  .svc-icon { font-size: 22px; margin-bottom: 10px; display: block; }
+  .svc-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--burg);
+    margin-bottom: 5px;
+  }
+  .svc.dark .svc-title { color: #f5e8eb; }
+  .svc-desc { font-size: 12.5px; color: var(--muted); line-height: 1.58; font-weight: 300; }
+  .svc.dark .svc-desc { color: rgba(255,255,255,.62); }
+
+  /* TWO COL */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 16px;
+  }
+  .card-cream {
+    background: var(--cream-dark);
+    border: 1px solid var(--border-cream);
+    border-radius: 18px;
+    padding: 1.5rem;
+  }
+  .card-burg {
+    background: var(--burg);
+    border-radius: 18px;
+    padding: 1.5rem;
+  }
+
+  /* SECTION LABELS */
+  .section-eyebrow {
+    font-family: 'Outfit', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: var(--burg);
+    margin-bottom: .65rem;
+  }
+  .section-eyebrow.light { color: rgba(255,255,255,.6); }
+  .card-heading {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: .5rem;
+    line-height: 1.2;
+  }
+  .card-heading.light { color: #fff; }
+
+  /* PROCESS */
+  .process-list { margin-bottom: 0; }
+  .process-item {
+    display: flex;
+    gap: 14px;
+    padding: 13px 0;
+    border-bottom: 1px solid var(--border-cream);
+  }
+  .process-item:last-child { border-bottom: none; }
+  .p-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--burg);
+    min-width: 26px;
+    margin-top: 1px;
+    font-style: italic;
+  }
+  .p-title { font-family: 'Outfit', sans-serif; font-size: 13px; font-weight: 600; color: var(--ink); margin-bottom: 3px; }
+  .p-text { font-size: 12px; color: var(--muted); line-height: 1.55; font-weight: 300; }
+
+  /* SKILLS */
+  .skills-row { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 1rem; }
+  .stag {
+    font-size: 11.5px;
+    font-weight: 400;
+    padding: 5px 13px;
+    border-radius: 100px;
+    font-family: 'Outfit', sans-serif;
+  }
+  .stag.burg { background: rgba(107,26,42,.18); color: #f5e8eb; font-weight: 500; }
+  .stag.pale { background: var(--burg-pale); color: var(--burg); border: 1px solid var(--border-burg); }
+
+  /* STATS */
+  .stat-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .stat-c {
+    background: var(--cream-dark);
+    border: 1px solid var(--border-cream);
+    border-radius: 14px;
+    padding: 1.1rem;
+    text-align: center;
+  }
+  .stat-n {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--burg);
+    line-height: 1;
+  }
+  .stat-l { font-size: 11px; color: var(--muted); margin-top: 5px; font-weight: 300; line-height: 1.4; }
+
+  /* WHY */
+  .why-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 1rem;
+  }
+  .why-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    padding: 10px;
+    background: rgba(107,26,42,.06);
+    border-radius: 10px;
+  }
+  .why-check {
+    width: 18px; height: 18px;
+    border-radius: 50%;
+    background: var(--burg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .why-check::after { content: '✓'; font-size: 9px; color: #fff; font-weight: 700; }
+  .why-text { font-size: 12px; color: var(--muted); line-height: 1.5; font-weight: 300; }
+
+  /* QUOTE */
+  .quote-block {
+    background: var(--burg-pale);
+    border-left: 3px solid var(--burg);
+    border-radius: 0 14px 14px 0;
+    padding: 1.3rem 1.5rem;
+    margin-bottom: 16px;
+  }
+  .q-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    font-style: italic;
+    color: var(--ink);
+    line-height: 1.68;
+    margin-bottom: .55rem;
+  }
+  .q-attr { font-size: 11px; color: var(--muted); font-weight: 500; letter-spacing: .04em; text-transform: uppercase; }
+
+  /* CTA */
+  .cta-full {
+    background: var(--burg);
+    border-radius: 20px;
+    padding: 2.2rem;
+    text-align: center;
+  }
+  .cta-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.15;
+    margin-bottom: .55rem;
+  }
+  .cta-sub {
+    font-size: 13.5px;
+    color: rgba(255,255,255,.65);
+    margin-bottom: 1.5rem;
+    line-height: 1.65;
+    font-weight: 300;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .badge-strip { display: flex; gap: 7px; flex-wrap: wrap; justify-content: center; margin-top: 1.2rem; }
+  .cbadge {
+    font-size: 11px;
+    color: rgba(255,255,255,.62);
+    padding: 4px 13px;
+    border: 1px solid rgba(255,255,255,.2);
+    border-radius: 100px;
+    font-weight: 300;
+  }
+
+  /* FOOTER */
+  .footer { text-align: center; margin-top: 1.5rem; font-size: 12px; color: var(--muted); }
+  .footer strong { color: var(--burg); font-weight: 600; }
+
+  /* CARD WHY */
+  .card-why {
+    background: var(--cream-dark);
+    border: 1px solid var(--border-cream);
+    border-radius: 18px;
+    padding: 1.5rem;
+    margin-bottom: 16px;
+  }
+
+  @media (max-width: 560px) {
+    .two-col, .services-grid, .why-grid, .stat-row { grid-template-columns: 1fr; }
+    .nav-links { display: none; }
+    .hero-name { font-size: 2.4rem; }
+  }
+</style>
+</head>
+<body>
+<div class="pf">
+
+  <nav class="nav-bar">
+    <span class="nav-name">Bhakti Agarwal</span>
+    <div class="nav-links">
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#process" class="nav-link">Process</a>
+      <a href="#contact" class="nav-link">Hire Me</a>
+    </div>
+  </nav>
+
+  <section class="hero-block">
+    <div class="hero-eyebrow"><span class="avail-dot"></span> Open for Projects · Worldwide</div>
+    <h1 class="hero-name">Bhakti Agarwal</h1>
+    <p class="hero-title">Content Writer · Social Media Strategist · AI Execution Specialist · Designer</p>
+    <p class="hero-desc">I help brands grow online through sharp content, intelligent strategy, stunning design, and AI systems that actually deliver — all managed end-to-end, remotely, for clients anywhere in the world.</p>
+    <div class="hero-cta">
+      <a href="#contact" class="btn-burg">Work With Me ↗</a>
+      <a href="#services" class="btn-outline">See What I Offer</a>
+    </div>
+  </section>
+
+  <div class="marquee-wrap" aria-hidden="true">
+    <div class="marquee-inner">
+      <span class="marquee-item">Content Writing</span><span class="mdot"></span>
+      <span class="marquee-item">Video Scripting</span><span class="mdot"></span>
+      <span class="marquee-item">Instagram Growth</span><span class="mdot"></span>
+      <span class="marquee-item">SEO Writing</span><span class="mdot"></span>
+      <span class="marquee-item">Brand Storytelling</span><span class="mdot"></span>
+      <span class="marquee-item">Logo Design</span><span class="mdot"></span>
+      <span class="marquee-item">Post Design</span><span class="mdot"></span>
+      <span class="marquee-item">Poster & Invitations</span><span class="mdot"></span>
+      <span class="marquee-item">AI Workflows</span><span class="mdot"></span>
+      <span class="marquee-item">Digital Roadmaps</span><span class="mdot"></span>
+      <span class="marquee-item">Social Campaigns</span><span class="mdot"></span>
+      <span class="marquee-item">Content Writing</span><span class="mdot"></span>
+      <span class="marquee-item">Video Scripting</span><span class="mdot"></span>
+      <span class="marquee-item">Instagram Growth</span><span class="mdot"></span>
+      <span class="marquee-item">SEO Writing</span><span class="mdot"></span>
+      <span class="marquee-item">Brand Storytelling</span><span class="mdot"></span>
+      <span class="marquee-item">Logo Design</span><span class="mdot"></span>
+      <span class="marquee-item">Post Design</span><span class="mdot"></span>
+      <span class="marquee-item">Poster & Invitations</span><span class="mdot"></span>
+      <span class="marquee-item">AI Workflows</span><span class="mdot"></span>
+      <span class="marquee-item">Digital Roadmaps</span><span class="mdot"></span>
+      <span class="marquee-item">Social Campaigns</span><span class="mdot"></span>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="services-grid">
+      <div class="svc dark">
+        <span class="svc-icon">✍️</span>
+        <div class="svc-title">Content Writing</div>
+        <div class="svc-desc">Blog posts, video scripts, website copy and campaign content — research-backed and built to convert.</div>
+      </div>
+      <div class="svc">
+        <span class="svc-icon">📣</span>
+        <div class="svc-title">Social Media Strategy</div>
+        <div class="svc-desc">Full-scale Instagram, LinkedIn and multi-platform campaigns — from ideation to scheduling.</div>
+      </div>
+      <div class="svc">
+        <span class="svc-icon">🗺️</span>
+        <div class="svc-title">Digital Growth Roadmaps</div>
+        <div class="svc-desc">Personalised content plans that map exactly how your brand scales — no templates, no guesswork.</div>
+      </div>
+      <div class="svc dark">
+        <span class="svc-icon">⚙️</span>
+        <div class="svc-title">AI Execution Systems</div>
+        <div class="svc-desc">Advanced ChatGPT & Claude prompting that 10× your output without losing brand authenticity.</div>
+      </div>
+      <div class="svc" style="grid-column: 1 / -1; background: var(--burg-pale); border-color: var(--border-burg);">
+        <span class="svc-icon">🎨</span>
+        <div class="svc-title">Design Services</div>
+        <div class="svc-desc" style="max-width:560px;">From brand identity to every visual touchpoint — logos, social media post designs, business cards, posters, invitations, and custom creatives that make your brand impossible to ignore.</div>
+        <div style="display:flex;flex-wrap:wrap;gap:7px;margin-top:12px;">
+          <span class="stag pale">Logo Design</span>
+          <span class="stag pale">Post Design</span>
+          <span class="stag pale">Business Cards</span>
+          <span class="stag pale">Posters</span>
+          <span class="stag pale">Invitations</span>
+          <span class="stag pale">Brand Identity</span>
+          <span class="stag pale">Social Creatives</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="two-col">
+      <div class="card-cream">
+        <div class="section-eyebrow">My Process</div>
+        <div class="process-list">
+          <div class="process-item">
+            <div class="p-num">01</div>
+            <div><div class="p-title">Brand Discovery</div><div class="p-text">Deep-dive into your brand, voice, and goals before a single word is written.</div></div>
+          </div>
+          <div class="process-item">
+            <div class="p-num">02</div>
+            <div><div class="p-title">Content Roadmap</div><div class="p-text">A bespoke growth strategy — built around your specific targets, not a template.</div></div>
+          </div>
+          <div class="process-item">
+            <div class="p-num">03</div>
+            <div><div class="p-title">AI-Led Execution</div><div class="p-text">High-volume, high-quality content delivered faster than any agency.</div></div>
+          </div>
+          <div class="process-item">
+            <div class="p-num">04</div>
+            <div><div class="p-title">Seamless Delivery</div><div class="p-text">Clear comms at every stage. Your vision, executed flawlessly, on time.</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="card-burg">
+        <div class="section-eyebrow light">Tools & Skills</div>
+        <div class="card-heading light" style="font-size:1.1rem;margin-bottom:.9rem">Everything I work with</div>
+        <div class="skills-row">
+          <span class="stag burg">ChatGPT</span>
+          <span class="stag burg">Claude AI</span>
+          <span class="stag burg">AI Prompting</span>
+          <span class="stag pale">Instagram</span>
+          <span class="stag pale">SEO Writing</span>
+          <span class="stag pale">Brand Storytelling</span>
+          <span class="stag pale">Video Scripting</span>
+          <span class="stag pale">Canva</span>
+          <span class="stag pale">Logo Design</span>
+          <span class="stag pale">Post & Poster Design</span>
+          <span class="stag pale">Invitations & Cards</span>
+          <span class="stag pale">Digital Roadmaps</span>
+          <span class="stag pale">LinkedIn</span>
+          <span class="stag pale">Social Strategy</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stat-row">
+    <div class="stat-c">
+      <div class="stat-n">10×</div>
+      <div class="stat-l">Content output with AI systems</div>
+    </div>
+    <div class="stat-c">
+      <div class="stat-n">🌍</div>
+      <div class="stat-l">Remote — available worldwide</div>
+    </div>
+    <div class="stat-c">
+      <div class="stat-n">100%</div>
+      <div class="stat-l">100% Customised</div>
+    </div>
+  </div>
+
+  <div class="card-why">
+    <div class="section-eyebrow">Why Bhakti</div>
+    <div class="card-heading" style="margin-bottom:.9rem">Strategist. Writer. AI Specialist.<br>All in one.</div>
+    <div class="why-grid">
+      <div class="why-item"><span class="why-check"></span><span class="why-text">Full-cycle ownership from first brief to final delivery</span></div>
+      <div class="why-item"><span class="why-check"></span><span class="why-text">Content built for algorithms AND real humans who buy</span></div>
+      <div class="why-item"><span class="why-check"></span><span class="why-text">AI speed without losing your brand's authentic voice</span></div>
+      <div class="why-item"><span class="why-check"></span><span class="why-text">Works with brands globally — not limited by location</span></div>
+    </div>
+  </div>
+
+  <section id="contact" class="cta-full">
+    <div class="cta-title">Let's grow your brand,<br>together.</div>
+    <p class="cta-sub">Whether you're a startup, a creator, or an established brand — if you're serious about building an online presence that truly converts, I'm ready.</p>
+    <a href="mailto:bhaktiagarwalwork@gmail.com" class="btn-cream">Start the Conversation ↗</a>
+    <a href="https://www.linkedin.com/in/bhakti-agarwal-72a95b3b6?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener noreferrer" class="btn-cream" style="margin-top:10px;display:inline-flex;align-items:center;gap:8px;">
+      <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+      Connect on LinkedIn ↗
+    </a>
+    <div class="badge-strip">
+      <span class="cbadge">Open to work</span>
+      <span class="cbadge">Remote globally</span>
+      <span class="cbadge">Quick turnaround</span>
+      <span class="cbadge">Startups & D2C</span>
+      <span class="cbadge">Creators & Brands</span>
+    </div>
+  </section>
+
+  <div class="footer">
+    <strong>Bhakti Agarwal</strong> · Freelance Content & AI Strategy · Available Worldwide<br>
+    <span style="margin-top:6px;display:inline-block;">
+      <a href="mailto:bhaktiagarwalwork@gmail.com" style="color:var(--burg);text-decoration:none;font-weight:500;">bhaktiagarwalwork@gmail.com</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.linkedin.com/in/bhakti-agarwal-72a95b3b6?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener noreferrer" style="color:var(--burg);text-decoration:none;font-weight:500;">LinkedIn ↗</a>
+    </span>
+  </div>
+
+</div>
+</body>
+</html>
